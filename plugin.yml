@@ -1,0 +1,19 @@
+name: UniversalCommandBlock
+version: 1.0.0
+main: dev.ucb.UcbPlugin
+api-version: '1.21.7'
+description: A block that opens a menu where anyone can type and run any command, no operator needed.
+
+commands:
+  ucb:
+    description: Universal Command Block admin command
+    usage: /ucb <give|reload>
+    permission: ucb.admin
+
+permissions:
+  ucb.admin:
+    description: Give Universal Command Blocks and reload the config
+    default: op
+  ucb.use:
+    description: Use a Universal Command Block
+    default: true

@@ -1,0 +1,22 @@
+# Universal Command Block configuration
+
+# Write every command someone runs through the block to the server console/log
+log-usage: true
+
+# Commands that nobody can run through the block (checked against every word of what was typed).
+# This is only a speed bump, not real security: clever players can find ways around it.
+# Empty the list ([]) if you really want players to be able to run absolutely anything.
+blocked-commands:
+  - op
+  - deop
+  - stop
+  - restart
+  - reload
+  - rl
+  - ban
+  - ban-ip
+  - pardon
+  - pardon-ip
+  - whitelist
+  - kick
+  - save-off
